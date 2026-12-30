@@ -17,7 +17,8 @@
                                     ShowBorder="true"                                     
                                     GroupType="Date" 
                                     WorkDays="WorkDays,Saturday" 
-                                    WorkTime="06:00:00-23:00:00">
+                                    WorkTime="06:00:00-23:00:00"
+                                    PopupMenuShowing="scheduler_PopupMenuShowing">
                 <dxsch:SchedulerControl.DataSource>
                     <dxsch:DataSource AppointmentsSource="{Binding SportEvents}" 
                                       ResourcesSource="{Binding SportChannels}" 
